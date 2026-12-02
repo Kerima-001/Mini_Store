@@ -1,0 +1,6 @@
+{
+  "name": "mini-store",
+  "version": "1.0.0",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": { "express": "^4.19.2" , "stripe": "^16.0.0" }
+}
