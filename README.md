@@ -51,14 +51,5 @@ There are 3 tests. They check that:
 - `public/` - the pages you see in the browser
 - `package.json` - project settings and commands
  
-## Problems and fixes
- 
-**The page does not open.**
-Make sure you ran `npm start` and the terminal is still open.
- 
-**I see an error about `venv`.**
-You can ignore it. `venv` is for Python. This project uses Node.js, so you only need `npm install`.
- 
-**Port 3000 is already in use.**
-Close the other program that uses it, or change the port in `server.js`.
+
  
